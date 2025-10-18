@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Lab Projects</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f0f2f5;
+        }
+        h1 {
+            color: #1a73e8;
+            text-align: center;
+        }
+        .projects {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        a {
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Full Stack Lab Projects</h1>
+    <div class="projects">
+        <div class="project-card">
+            <h2><a href="digital-clock/">Digital Clock</a></h2>
+            <p>A sleek digital clock showing current time in HH.MM.SS format.</p>
+        </div>
+        <div class="project-card">
+            <h2><a href="anagrams/">Anagram Checker</a></h2>
+            <p>Check if two words are anagrams of each other.</p>
+        </div>
+        <div class="project-card">
+            <h2><a href="form-validation/">Form Validation</a></h2>
+            <p>Example of form validation using JavaScript.</p>
+        </div>
+    </div>
+</body>
+</html>
