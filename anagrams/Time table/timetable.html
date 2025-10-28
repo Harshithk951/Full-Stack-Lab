@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Time Table</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+            transition: background-color 0.3s ease;
+        }
+
+        .break-row {
+            background-color: #e8f4f8 !important;
+            font-weight: bold;
+            color: #2980b9;
+        }
+
+        .lunch-row {
+            background-color: #e8f8f5 !important;
+            font-weight: bold;
+            color: #27ae60;
+        }
+
+        @media (max-width: 768px) {
+            table {
+                font-size: 14px;
+            }
+            
+            th, td {
+                padding: 10px 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>College Time Table</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>9:30 - 10:30</td>
+                    <td>Full Stack Dev</td>
+                    <td>Operating Systems</td>
+                    <td>Computer Networks</td>
+                    <td>Software Eng.</td>
+                    <td>.NET</td>
+                </tr>
+                <tr>
+                    <td>10:30 - 11:30</td>
+                    <td>Operating Systems</td>
+                    <td>Computer Networks</td>
+                    <td>Full Stack Dev</td>
+                    <td>.NET</td>
+                    <td>Software Eng.</td>
+                </tr>
+                <tr class="break-row">
+                    <td>11:30 - 11:45</td>
+                    <td colspan="5">Short Break</td>
+                </tr>
+                <tr>
+                    <td>11:45 - 12:45</td>
+                    <td>Computer Networks</td>
+                    <td>Software Eng.</td>
+                    <td>Operating Systems</td>
+                    <td>Full Stack Dev</td>
+                    <td>.NET</td>
+                </tr>
+                <tr>
+                    <td>12:45 - 1:45</td>
+                    <td>.NET</td>
+                    <td>Full Stack Dev</td>
+                    <td>Software Eng.</td>
+                    <td>Operating Systems</td>
+                    <td>Computer Networks</td>
+                </tr>
+                <tr class="lunch-row">
+                    <td>1:45 - 2:30</td>
+                    <td colspan="5">Lunch Break</td>
+                </tr>
+                <tr>
+                    <td>2:30 - 3:30</td>
+                    <td>Software Eng.</td>
+                    <td>.NET</td>
+                    <td>Full Stack Dev</td>
+                    <td>Computer Networks</td>
+                    <td>Operating Systems</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
